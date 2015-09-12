@@ -9,7 +9,7 @@
 			<li>ModuleTop Level Module Uses View</li>
 		</ol>
 		</li>
-		<li>C&amp;C Views
+		<li> Views
 		<ol>
 			<li>Top Level SOA View</li>
 		</ol>
