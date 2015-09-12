@@ -2,7 +2,7 @@
 <tbody>
 <tr>
 <td><b>Use Case Element</b></td>
-<td>Description</td>
+<td><b>Description</b></td>
 </tr>
 <tr>
 <td><b>Use Case Number</b></td>
