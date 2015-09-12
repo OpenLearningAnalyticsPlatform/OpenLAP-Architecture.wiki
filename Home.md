@@ -1,20 +1,37 @@
-1. System Overview
-2. Documentation Roadmap
-3. How a View is Documented
-4. Views
-  1. Module Views
-    1. Module Top Level Module Uses View
-  2. C&C Views
-    1. Top Level SOA View
-  3. Allocation Views
-    1. Deployment View
-    2. Install View
-    3. Implementation View
-5. Mapping Between Views
-6. Rationale
-7. Mapping Requirements to Architecture
-8. Open Questions
+<ol>
+	<li>System Overview</li>
+	<li>Documentation Roadmap</li>
+	<li>How a View is Documented</li>
+	<li>Views
+	<ol>
+		<li>Module Views
+		<ol>
+			<li>ModuleTop Level Module Uses View</li>
+		</ol>
+		</li>
+		<li>C&amp;C Views
+		<ol>
+			<li>Top Level SOA View</li>
+		</ol>
+		</li>
+		<li>Allocation Views
+		<ol>
+			<li>Deployment View</li>
+			<li>Install View</li>
+			<li>Implementation View</li>
+		</ol>
+		</li>
+	</ol>
+	</li>
+	<li>Mapping Between Views</li>
+	<li>Rationale</li>
+	<li>Mapping Requirements to Architecture</li>
+	<li>Open Questions</li>
+</ol>
 
-Directory
-* Glossary and Acronyms
-* Referenced Materials
+<p>Directory</p>
+
+<ul>
+	<li>Glossary and Acronyms</li>
+	<li>Referenced Materials</li>
+</ul>
