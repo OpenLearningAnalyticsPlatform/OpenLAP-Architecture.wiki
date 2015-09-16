@@ -6,8 +6,10 @@
 <ol>
 <li>Data Collection and Data Storage
 <ol>
-<li>Module Views</li>
-<li>C&amp;C Views</li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.1.1.-OLAP-Data-Collection-and-Data-Storage:-Module-Views">Module Views</a>
+</li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.1.2.-OLAP-Data-Collection-and-Data-Storage:-C&C-Views">C&amp;C Views</a>
+</li>
 </ol>
 </li>
 <li>Analytics Engine
