@@ -8,7 +8,6 @@
 <ol>
 <li>Module Views</li>
 <li>C&amp;C Views</li>
-<li>Allocation Views</li>
 </ol>
 </li>
 <li>Analytics Engine
@@ -29,7 +28,6 @@
 <ol>
 <li>Module Views</li>
 <li>C&amp;C Views</li>
-<li>Allocation Views</li>
 </ol>
 </li>
 <li>Analytics Methods
