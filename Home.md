@@ -16,14 +16,12 @@
 <ol>
 <li>Module Views</li>
 <li>C&amp;C Views</li>
-<li>Allocation Views</li>
 </ol>
 </li>
 <li>Indicator Engine
 <ol>
 <li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.3.1.-OLAP-Indicator-Engine:-Module-Views">Module Views</a></li>
-<li>C&amp;C Views</li>
-<li>Allocation Views</li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.3.2.-OLAP-Indicator-Engine:-C&C-Views">C&amp;C Views</a></li>
 </ol>
 </li>
 <li>Visualizer
@@ -36,14 +34,12 @@
 <ol>
 <li>Module Views</li>
 <li>C&amp;C Views</li>
-<li>Allocation Views</li>
 </ol>
 </li>
 <li>Analytics Modules
 <ol>
 <li>Module Views</li>
 <li>C&amp;C Views</li>
-<li>Allocation Views</li>
 </ol>
 </li>
 </ol>
