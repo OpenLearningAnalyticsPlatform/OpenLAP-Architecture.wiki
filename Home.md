@@ -42,6 +42,12 @@
 <li>C&amp;C Views</li>
 </ol>
 </li>
+<li>OLAP MVC Client
+<ol>
+<li>Module Views</li>
+<li>C&amp;C Views</li>
+</ol>
+</li>
 </ol>
 </li>
 <li><a href="https://github.com/lechip/OLAPArchitecture/wiki/5.-Mapping-Between-Views">Mapping Between Views</a></li>
