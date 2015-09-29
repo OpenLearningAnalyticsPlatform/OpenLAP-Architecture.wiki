@@ -44,7 +44,7 @@
 </li>
 <li>OLAP MVC Client
 <ol>
-<li>Module Views</li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.7.1.-OLAP-MVC-Client:-Module-Views">Module Views</a></li>
 <li>C&amp;C Views</li>
 </ol>
 </li>
