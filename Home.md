@@ -46,6 +46,7 @@
 <ol>
 <li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.7.1.-OLAP-MVC-Client:-Module-Views">Module Views</a></li>
 <li>C&amp;C Views</li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.7.2.-OLAP-MVC-Client:-C&C-Views">C&amp;C Views</a></li>
 </ol>
 </li>
 </ol>
