@@ -14,8 +14,8 @@
 </li>
 <li>Analytics Engine
 <ol>
-<li>Module Views</li>
-<li>C&amp;C Views</li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.2.1.-OLAP-Analytics-Engine:-Module-Views">Module Views</a>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.2.2.-OLAP-Analytics-Engine:-C&C-Views">C&amp;C Views</a>
 </ol>
 </li>
 <li>Indicator Engine
