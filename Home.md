@@ -50,7 +50,6 @@
 </li>
 </ol>
 </li>
-<li><a href="https://github.com/lechip/OLAPArchitecture/wiki/5.-Mapping-Between-Views">Mapping Between Views</a></li>
 <li><a href="https://github.com/lechip/OLAPArchitecture/wiki/6.-Rationale">Rationale</a></li>
 <li><a href="https://github.com/lechip/OLAPArchitecture/wiki/7.-Mapping-Requirements-to-Architecture">Mapping Requirements to Architecture</a></li>
 <li><a href="https://github.com/lechip/OLAPArchitecture/wiki/8.-Open-Questions">Open Questions</a></li>
