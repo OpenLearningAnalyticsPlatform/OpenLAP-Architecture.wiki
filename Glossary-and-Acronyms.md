@@ -4,7 +4,7 @@
 * Triad: A triad consist of a grouping of the references to an Indicator, an Analytics Method and a Visualization. The Triad may or may not have a reference to the Analytics Method, but always has a reference to the Indicator and the Visualization.
 
 # Acronyms
-* C&C: Stands for "Components and Connectors". The view that describes the components and connectors of the different Macro Components.
+* **C&C**: Stands for "Components and Connectors". The view that describes the components and connectors of the different Macro Components.
 
 # Naming Conventions
 
