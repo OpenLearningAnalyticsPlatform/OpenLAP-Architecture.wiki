@@ -26,8 +26,8 @@
 </li>
 <li>Visualizer
 <ol>
-<li>Module Views</li>
-<li>C&amp;C Views</li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.4.1.-OLAP-Visualizer:-Module-Views">Module Views</a></li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.4.2.-OLAP-Visualizer:-C&C-Views">C&amp;C Views</a></li>
 </ol>
 </li>
 <li>Analytics Methods
