@@ -50,9 +50,9 @@
 </li>
 </ol>
 </li>
-<li><a href="https://github.com/lechip/OLAPArchitecture/wiki/6.-Rationale">Rationale</a></li>
-<li><a href="https://github.com/lechip/OLAPArchitecture/wiki/7.-Mapping-Requirements-to-Architecture">Mapping Requirements to Architecture</a></li>
-<li><a href="https://github.com/lechip/OLAPArchitecture/wiki/8.-Open-Questions">Open Questions</a></li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/5.-Rationale">Rationale</a></li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/6.-Mapping-Requirements-to-Architecture">Mapping Requirements to Architecture</a></li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/7.-Open-Questions">Open Questions</a></li>
 </ol>
 
 Directory
