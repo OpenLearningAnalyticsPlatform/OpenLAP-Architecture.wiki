@@ -38,7 +38,7 @@
 </li>
 <li>Analytics Modules
 <ol>
-<<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.6.1.-OLAP-Analytics-Modules:-Module-Views">Module Views</a></li>
+<li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.6.1.-OLAP-Analytics-Modules:-Module-Views">Module Views</a></li>
 <li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.6.2.-OLAP-Analytics-Modules:-C&C-Views">C&amp;C Views</a></li>
 </ol>
 </li>
