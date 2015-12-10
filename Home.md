@@ -42,7 +42,7 @@
 <li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.6.2.-OLAP-Analytics-Modules:-C&C-Views">C&amp;C Views</a></li>
 </ol>
 </li>
-<li>OLAP MVC Client
+<li>OpenLAP Web Client
 <ol>
 <li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.7.1.-OLAP-MVC-Client:-Module-Views">Module Views</a></li>
 <li><a href="https://github.com/OpenLearningAnalyticsPlatform/OLAPArchitecture/wiki/4.7.2.-OLAP-MVC-Client:-C&C-Views">C&amp;C Views</a></li>
