@@ -27,7 +27,7 @@
           <li>Visualizer
             <ol>
               <li><a href="https://github.com/OpenLearningAnalyticsPlatform/OpenLAP-Architecture/wiki/4.4.1.-Visualizer:-Module-Views">Module Views</a></li>
-              <li><a href="https://github.com/OpenLearningAnalyticsPlatform/OpenLAP-Architecture/wiki/4.4.2.-OLAP-Visualizer:-C&C-Views">C&amp;C Views</a></li>
+              <li><a href="https://github.com/OpenLearningAnalyticsPlatform/OpenLAP-Architecture/wiki/4.4.2.-Visualizer:-C&C-Views">C&amp;C Views</a></li>
             </ol>
           </li>
           <li>Analytics Methods
