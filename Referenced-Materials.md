@@ -1,4 +1,4 @@
-
+```latex
 @mastersthesis{tanmayaThesis,
 author = {Mahapatra, Tanmaya},
 title = {A Rule-Based Indicator Definition Tool For Personalized Learning Analytics},
@@ -667,3 +667,4 @@ year = "2016",
 url = {https://github.com/},
 note = "Online; accessed 2016, 19 February"
 }
+```
