@@ -1,9 +1,4 @@
-# References in .bib format
-```
-----------------------------------------------------------------
-THESIS
-----------------------------------------------------------------
-Tanmaya Mahapatra
+
 @mastersthesis{tanmayaThesis,
 author = {Mahapatra, Tanmaya},
 title = {A Rule-Based Indicator Definition Tool For Personalized Learning Analytics},
@@ -11,7 +6,7 @@ school = {RWTH, Aachen},
 year = {2015}
 }
 
-Bassim Bashir
+
 @mastersthesis{bassimThesis,
 author = {Bashir, Bassim},
 title = {Modular Visualization Framework for the Open Learning Analytics Platform},
@@ -19,7 +14,6 @@ school = {RWTH, Aachen},
 year = {2015}
 }
 
-Memoona Mughal
 @mastersthesis{memoonaThesis,
 author = {Mughal, Memoona},
 title = {Design and Implementation of an Indicator Editor for Personalized Learning Analytics},
@@ -27,7 +21,6 @@ school = {RWTH, Aachen},
 year = {2015}
 }
 
-Mareike Bültmann
 @mastersthesis{mareikeThesis,
 author = {Bültmann, Mareike},
 title = {Design Und Usability-Studie Eines Learning Analytics Werkzeugs},
@@ -35,10 +28,6 @@ school = {RWTH, Aachen},
 year = {2011}
 }
 
-----------------------------------------------------------------
-PAPERS & ARTICLES
-----------------------------------------------------------------
-01 Toward an Open Learning Analytics Ecosystem
 @article{chatti2015learningecosystem,
 title={Toward an Open Learning Analytics Ecosystem},
 author={Chatti and Muslim, Schroeder},
@@ -47,7 +36,6 @@ year={2015},
 volume={ }
 }
 
-A Reference Model for Learning Analytics
 @article{chatti2012reference,
 title={A reference model for learning analytics},
 author={Chatti, Mohamed Amine and Dyckhoff, Anna Lea and Schroeder, Ulrik and Th{\"u}s, Hendrik},
@@ -59,14 +47,12 @@ year={2012},
 publisher={Inderscience}
 }
 
-Learning Analytics: Challenges and Future Research Directions
 @article{chatti2014learning,
 title={Learning Analytics: Challenges and Future Research Directions},
 author={Chatti, Mohamed Amine and Lukarov, Vlatko and Th{\"u}s, Hendrik and Muslim, Arham and Yousef, Ahmed Mohamed Fahmy and Wahid, Usman and Greven, Christoph and Chakrabarti, Arnab and Schroeder, Ulrik},
 year={2014}
 }
 
-For EDM Learning analytics: drivers, developments and challenges
 @article{ferguson2012learning,
 title={Learning analytics: drivers, developments and challenges},
 author={Ferguson, Rebecca},
@@ -78,7 +64,6 @@ year={2012},
 publisher={Inderscience Publishers}
 }
 
-For Action Anaytics: Action Analytics: Measuring and Improving Performance that Matters in Higher Education
 @article{norris2008action,
 title={Action Analytics: Measuring and Improving Performance that Matters in Higher Education.},
 author={Norris, Donald and Baer, Linda and Leonard, Joan and Pugliese, Louis and Lefrere, Paul},
@@ -90,7 +75,6 @@ year={2008},
 publisher={ERIC}
 }
 
-Academic analytics: The uses of management information and technology in higher education
 @article{goldstein2005academic,
 title={Academic analytics: The uses of management information and technology in higher education},
 author={Goldstein, Philip J and Katz, Richard N},
@@ -98,7 +82,6 @@ year={2005},
 publisher={Educause}
 }
 
-07 Architectural Blueprints - The 4+1 View Model of Software Architecture
 @article{kruchten1995architectural,
 title={Architectural Blueprints—The “4+ 1” View Model of Software Architecture},
 author={Kruchten, Philippe},
@@ -108,7 +91,6 @@ pages={540--555},
 year={1995}
 }
 
-Estimating Understandability of Software Documents
 @article{laitinen1996estimating,
 title={Estimating understandability of software documents},
 author={Laitinen, Kari},
@@ -120,7 +102,6 @@ year={1996},
 publisher={ACM}
 }
 
-10 ATAM Method for ARchitecture Evaluation
 @techreport{kazman2000atam,
 title={ATAM: Method for architecture evaluation},
 author={Kazman, Rick and Klein, Mark and Clements, Paul},
@@ -128,7 +109,6 @@ year={2000},
 institution={DTIC Document}
 }
 
-09 What is PMML? Explore the power of predictive analytics and open standards
 @article{guazzelli2010pmml,
 title={What is PMML? Explore the power of predictive analytics and open standards},
 author={Guazzelli, A},
@@ -136,7 +116,6 @@ journal={IBM developerWorks},
 year={2010}
 }
 
-08 PMML: An open standard for sharing models
 @article{guazzelli2009pmml,
 title={PMML: An open standard for sharing models},
 author={Guazzelli, Alex and Zeller, Michael and Lin, Wen-Ching and Williams, Graham},
@@ -147,7 +126,6 @@ pages={60--65},
 year={2009}
 }
 
-02 Open Learning Analytics an integrated & modularized platform
 @phdthesis{siemens2011open,
 title={Open Learning Analytics: an integrated \& modularized platform},
 author={Siemens, George and Gasevic, Dragan and Haythornthwaite, Caroline and Dawson, Shane and Shum, Simon Buckingham and Ferguson, Rebecca and Duval, Erik and Verbert, Katrien and Baker, RSJD},
@@ -155,7 +133,6 @@ year={2011},
 school={Open University Press}
 }
 
-Apereo Learning Analytics Processor Wiki
 @misc{apereoLAProcessorWiki,
 title = {Apereo Learning Analytics Processor Wiki},
 month = August,
@@ -163,7 +140,6 @@ year = {2015},
 howpublished={\url{https://confluence.sakaiproject.org/display/LAI/Apereo+Learning+Analytics+Processor}}
 }
 
-B00 Microsoft Application Architecture Guide, 2nd Edition
 @article{meier2009microsoft,
 title={Microsoft application architecture guide},
 author={Meier, JD and Hill, David and Homer, A and Jason, Taylor and Bansode, P and Wall, L and Boucher Jr, R and Bogawat, A},
@@ -171,7 +147,6 @@ year={2009},
 publisher={Microsoft Press Book}
 }
 
-Apereo Home Page Incubator Project on Learning Analytics Initiative
 @misc{apereoHomePageIncubatorLAI,
 title = {Apereo Home Page Incubator Project on Learning Analytics Initiative},
 month = August,
@@ -179,7 +154,6 @@ year = {2015},
 howpublished={\url{https://www.apereo.org/communities/learning-analytics-initiative}}
 }
 
-[McCa76] A complexity measure
 @article{mccabe1976complexity,
 title={A complexity measure},
 author={McCabe, Thomas J},
@@ -190,7 +164,6 @@ year={1976},
 publisher={IEEE}
 }
 
-[McBu89] Design Complexity Measurement and Testing
 @article{mccabe1989design,
 title={Design complexity measurement and testing},
 author={McCabe, Thomas J and Butler, Charles W},
@@ -202,7 +175,6 @@ year={1989},
 publisher={ACM}
 }
 
-LCOM2 Coupling and cohesion
 @article{henderson1996coupling,
 title={Coupling and cohesion (towards a valid metrics suite for object-oriented analysis and design)},
 author={Henderson-Sellers, Brian and Constantine, Larry L and Graham, Ian M},
@@ -213,7 +185,6 @@ pages={143--158},
 year={1996}
 }
 
-Architecture Dependency and Association Coupling
 @book{hitz1995measuring,
 title={Measuring coupling and cohesion in object-oriented systems},
 author={Hitz, Martin and Montazeri, Behzad},
@@ -231,14 +202,12 @@ pages={6--47},
 year={2014}
 }
 
-IMS Learning Analytics Withe Paper CALIPER
 @misc{ims2013learning,
 title={Learning Measurement for Analytics Whitepaper},
 author={IMS Global Learning Consortium and others},
 year={2013}
 }
 
-xAPI SCORM
 @article{advanced2001sharable,
 title={Sharable Content Object Reference Model (SCORM™)},
 author={Advanced Distributed Learning Initiative and others},
@@ -246,7 +215,6 @@ journal={Advanced Distributed Learning},
 year={2001}
 }
 
-ETL
 @article{vassiliadis2009survey,
 title={A survey of Extract--transform--Load technology},
 author={Vassiliadis, Panos},
@@ -258,7 +226,6 @@ year={2009},
 publisher={IGI Global}
 }
 
-Educational data mining: a survey from 1995 to 2005
 @article{romero2007educational,
 title={Educational data mining: A survey from 1995 to 2005},
 author={Romero, Cristobal and Ventura, Sebastian},
@@ -270,7 +237,6 @@ year={2007},
 publisher={Elsevier}
 }
 
-Attention please!: learning analytics for visualization and recommendation. Problems on LA
 @inproceedings{duval2011attention,
 title={Attention please!: learning analytics for visualization and recommendation},
 author={Duval, Erik},
@@ -280,7 +246,6 @@ year={2011},
 organization={ACM}
 }
 
-web analytics
 @book{croll2009complete,
 title={Complete web monitoring: watching your visitors, performance, communities, and competitors},
 author={Croll, Alistair and Power, Sean},
@@ -288,7 +253,6 @@ year={2009},
 publisher={" O'Reilly Media, Inc."}
 }
 
-IEEE LOM
 @article{barker2005ieee,
 title={What is ieee learning object metadata/ims learning resource metadata},
 author={Barker, Phil},
@@ -296,7 +260,6 @@ journal={cetis standards briefings series},
 year={2005}
 }
 
-LCDM
 @inproceedings{lukarov2014data,
 title={Data Models in Learning Analytics},
 author={Lukarov, Vlatko and Chatti, Mohamed Amine and Th{\"u}s, Hendrik and Kia, Fatemeh Salehian and Muslim, Arham and Greven, Christoph and Schroeder, Ulrik},
@@ -306,7 +269,6 @@ year={2014},
 organization={Citeseer}
 }
 
-Learning Analytics Interoperability-The Big Picture In Brief
 @article{cooper2014learning,
 title={Learning Analytics Interoperability-The Big Picture In Brief},
 author={Cooper, Adam},
@@ -314,14 +276,12 @@ journal={Learning Analytics Community Exchange},
 year={2014}
 }
 
-% 07 Learning Analytics Interoperability - a survey of current literature and candidate standards
 @article{cooper2013learning,
   title={Learning Analytics Interoperability-a survey of current literature and candidate standards},
   author={Cooper, Adam R},
   year={2013}
 }
 
-Quality requirements
 @article{boehm1996identifying,
 title={Identifying quality-requirement conflicts},
 author={Boehm, Barry and In, Hoh},
@@ -333,7 +293,6 @@ year={1996},
 publisher={IEEE Computer Society}
 }
 
-Cohesion and Coupling
 @inproceedings{sefika1996monitoring,
   title={Monitoring compliance of a software system with its high-level design models},
   author={Sefika, Mohlalefi and Sane, Aamod and Campbell, Roy H},
@@ -343,7 +302,6 @@ Cohesion and Coupling
   organization={IEEE Computer Society}
 }
 
-Software reusability
 @inproceedings{poulin1994measuring,
   title={Measuring software reusability},
   author={Poulin, Jeffrey S},
@@ -353,7 +311,6 @@ Software reusability
   organization={IEEE}
 }
 
-Data integration
 @inproceedings{lenzerini2002data,
   title={Data integration: A theoretical perspective},
   author={Lenzerini, Maurizio},
@@ -363,7 +320,6 @@ Data integration
   organization={ACM}
 }
 
-Usability
 @article{brooke1996sus,
   title={SUS-A quick and dirty usability scale},
   author={Brooke, John and others},
@@ -375,7 +331,6 @@ Usability
   publisher={London}
 }
 
-Flexible and Extensible
 @article{fayad1997object,
   title={Object-oriented application frameworks},
   author={Fayad, Mohamed and Schmidt, Douglas C},
@@ -387,7 +342,6 @@ Flexible and Extensible
   publisher={ACM}
 }
 
-Transparency
 @article{zhu2002information,
   title={Information transparency in electronic marketplaces: Why data transparency may hinder the adoption of B2B exchanges},
   author={Zhu, Kevin},
@@ -409,14 +363,12 @@ JSONRFC
   year={2006}
 }
 
-Inversion of Control
 @misc{fowler2004inversion,
   title={Inversion of control containers and the dependency injection pattern},
   author={Fowler, Martin},
   year={2004}
 }
 
-NoSQL
 @inproceedings{boicea2012mongodb,
   title={MongoDB vs Oracle--Database Comparison},
   author={Boicea, Alexandru and Radulescu, Florin and Agapin, Laura Ioana},
@@ -426,10 +378,7 @@ NoSQL
   organization={IEEE}
 }
 
-----------------------------------------------------------------
-BOOKS
-----------------------------------------------------------------
-B12 Documenting Software Architectures - 2nd Ed
+
 @book{bachmann2011documenting,
 title={Documenting Software Architectures: Views and Beyond},
 author={Bachmann, Felix and Bass, Len and Garlan, David and Ivers, James and Little, Reed and Merson, Paulo and Nord, Robert and Stafford, Judith},
@@ -437,7 +386,6 @@ year={2011},
 publisher={Addison-Wesley Professional}
 }
 
-B09 Patterns of Enterprise Application Architecture
 @book{fowler2002patterns,
 title={Patterns of enterprise application architecture},
 author={Fowler, Martin},
@@ -445,7 +393,6 @@ year={2002},
 publisher={Addison-Wesley Longman Publishing Co., Inc.}
 }
 
-B01 Software architecture: foundations, theory, and practice
 @book{taylor2009software,
 title={Software architecture: foundations, theory, and practice},
 author={Taylor, Richard N and Medvidovic, Nenad and Dashofy, Eric M},
@@ -453,7 +400,6 @@ year={2009},
 publisher={Wiley Publishing}
 }
 
-Design patterns: elements of reusable object-oriented software
 @book{gamma1994design,
 title={Design patterns: elements of reusable object-oriented software},
 author={Gamma, Erich and Helm, Richard and Johnson, Ralph and Vlissides, John},
@@ -461,7 +407,6 @@ year={1994},
 publisher={Pearson Education}
 }
 
-For CRUD definition
 @book{martin1983managing,
 title={Managing the data-base environment},
 author={Martin, James and Savant Institute},
@@ -469,7 +414,6 @@ year={1983},
 publisher={Prentice-Hall Englewood Cliffs (NJ)}
 }
 
-Learning Spring Boot
 @book{turnquist2014learning,
 title={Learning Spring Boot},
 author={Turnquist, Greg L},
@@ -477,7 +421,6 @@ year={2014},
 publisher={Packt Publishing Ltd}
 }
 
-METRICS: Agile software development: principles, patterns, and practices
 @book{martin2003agile,
 title={Agile software development: principles, patterns, and practices},
 author={Martin, Robert Cecil},
@@ -485,7 +428,6 @@ year={2003},
 publisher={Prentice Hall PTR}
 }
 
-Complexity: A complexity measure
 @article{mccabe1976complexity,
 title={A complexity measure},
 author={McCabe, Thomas J},
@@ -496,7 +438,6 @@ year={1976},
 publisher={IEEE}
 }
 
-REST API book
 @book{masse2011rest,
 title={REST API design rulebook},
 author={Masse, Mark},
@@ -504,7 +445,6 @@ year={2011},
 publisher={" O'Reilly Media, Inc."}
 }
 
-The Spring Framework
 @article{johnson2004spring,
 title={The Spring Framework--Reference Documentation},
 author={Johnson, Rod and Hoeller, Juergen and Donald, Keith and Sampaleanu, Colin and Harrop, Rob and Risberg, Thomas and Arendsen, Alef and Davison, Darren and Kopylenko, Dmitriy and Pollack, Mark and others},
@@ -513,7 +453,6 @@ volume={21},
 year={2004}
 }
 
-Modularity
 @book{meyer1988object,
   title={Object-oriented software construction},
   author={Meyer, Bertrand},
@@ -522,7 +461,6 @@ Modularity
   publisher={Prentice hall New York}
 }
 
-MySql
 @book{widenius2002mysql,
   title={MySQL reference manual: documentation from the source},
   author={Widenius, Michael and Axmark, David},
@@ -530,7 +468,6 @@ MySql
   publisher={" O'Reilly Media, Inc."}
 }
 
-Hibernate
 @article{bauer2005hibernate,
   title={Hibernate in action},
   author={Bauer, Christian and King, Gavin},
@@ -538,7 +475,6 @@ Hibernate
   publisher={Manning Greenwich CT}
 }
 
-Java virtual machine
 @book{lindholm2014java,
   title={The Java virtual machine specification},
   author={Lindholm, Tim and Yellin, Frank and Bracha, Gilad and Buckley, Alex},
@@ -546,7 +482,6 @@ Java virtual machine
   publisher={Pearson Education}
 }
 
-Java class loader
 @article{liang1998dynamic,
   title={Dynamic class loading in the Java virtual machine},
   author={Liang, Sheng and Bracha, Gilad},
@@ -558,7 +493,6 @@ Java class loader
   publisher={ACM}
 }
 
-MongoDB
 @book{banker2011mongodb,
   title={MongoDB in action},
   author={Banker, Kyle},
@@ -566,7 +500,6 @@ MongoDB
   publisher={Manning Publications Co.}
 }
 
-CouchDB
 @book{anderson2010couchdb,
   title={CouchDB: the definitive guide},
   author={Anderson, J Chris and Lehnardt, Jan and Slater, Noah},
@@ -574,7 +507,6 @@ CouchDB
   publisher={" O'Reilly Media, Inc."}
 }
 
-Gradle
 @book{muschko2014gradle,
   title={Gradle in Action},
   author={Muschko, Benjamin},
@@ -582,14 +514,13 @@ Gradle
   publisher={Manning}
 }
 
-Linux commands
 @book{sobell2005practical,
   title={A practical guide to Linux commands, editors, and shell programming},
   author={Sobell, Mark G},
   year={2005},
   publisher={Prentice Hall Professional Technical Reference}
 }
-Linux commands
+
 @book{blum2008linux,
   title={Linux command line and shell scripting bible},
   author={Blum, Richard},
@@ -598,7 +529,6 @@ Linux commands
   publisher={John Wiley \& Sons}
 }
 
-IntelliJ IDEA
 @misc{saunders2006intellij,
   title={IntelliJ IDEA in Action},
   author={Saunders, Stephen and Fields, DK and Belayev, E},
@@ -606,7 +536,6 @@ IntelliJ IDEA
   publisher={Manning}
 }
 
-UML
 @book{rumbaugh2004unified,
   title={Unified Modeling Language Reference Manual, The},
   author={Rumbaugh, James and Jacobson, Ivar and Booch, Grady},
@@ -614,10 +543,6 @@ UML
   publisher={Pearson Higher Education}
 }
 
-----------------------------------------------------------------
-WEB PAGES
-----------------------------------------------------------------
-jcl
 @misc{jclGithub,
 author = "Kamran Zafar",
 title = "Jar Class Loader Project Home GitHub",
@@ -626,7 +551,6 @@ url = {https://github.com/kamranzafar/JCL/},
 note = "Online; accessed 2015, 06 August"
 }
 
-"MySQL. (2015, December 24). MySQL 5.7 Reference Manual. Retrieved from http://dev.mysql.com/doc/refman/5.7/en/data-types.html"
 @misc{MySQLRef,
 author = "MySQL",
 title = "MySQL 5.7 Reference Manual",
@@ -635,7 +559,6 @@ url = {http://dev.mysql.com/doc/refman/5.7/en/data-types.html},
 note = "Online; accessed 2015, December 24"
 }
 
-Viewing the Contents of a JAR File, TF command
 @misc{javaJarCommand,
 author = "Oracle",
 title = "Viewing the Contents of a JAR File",
@@ -644,7 +567,6 @@ url = {https://docs.oracle.com/javase/tutorial/deployment/jar/view.html},
 note = "Online; accessed 2016, January 12"
 }
 
-"Jackson. (2009). Jackson Project Home atgithub. Retrieved from https://github.com/FasterXML/jackson"
 @misc{Jackson,
 author = "FasterXML",
 title = "Jackson Project Home GitHub",
@@ -653,7 +575,6 @@ url = {https://github.com/FasterXML/jackson},
 note = "Online; accessed 2016, January 19"
 }
 
-GSON
 @misc{googleGson,
 author = "googleGson",
 title = "Gson Project Home GitHub",
@@ -662,7 +583,6 @@ url = {https://github.com/google/gson},
 note = "Online; accessed 2016, January 19"
 }
 
-Modeling Metrics for UML Diagrams
 @misc{seidlMetricsWeb,
 author = "Richard Seidl",
 title = "Modeling Metrics for UML Diagrams",
@@ -671,7 +591,6 @@ url = {http://www.richard-seidl.com/modeling-metrics-for-uml-diagrams/},
 note = "Online; accessed 2015, November 30"
 }
 
-aivosto Project Analyzer
 @misc{aivostoProjectAnalyzer,
 author = "Aivosto Oy",
 title = "Project Analyzer v10.2",
@@ -680,8 +599,6 @@ url = {http://www.aivosto.com/},
 note = "Online; accessed 2015, November 30"
 }
 
-MetricsReloaded
-aivosto Project Analyzer
 @misc{metricsReloaded,
 author = "Bas Leijdekkers",
 title = "MetricsReloaded for IntelliJ IDEA",
@@ -690,7 +607,6 @@ url = {https://github.com/BasLeijdekkers/MetricsReloaded},
 note = "Online; accessed 2016, January 31"
 }
 
-Siemens Learning Analytics
 @misc{siemensGeorge2010,
 author = "Siemens, George",
 title = "What Are Learning Analytics?",
@@ -699,7 +615,6 @@ url = {http://www.elearnspace.org/blog/2010/08/25/what-are-learning-analytics/},
 note = "Online; accessed 2015, May 10"
 }
 
-Siemens Learning Analytics
 @misc{sakaiLMSweb,
 author = "Apereo Foundation",
 title = "Sakai Open Source LMS",
@@ -708,7 +623,7 @@ url = {https://sakaiproject.org/},
 note = "Online; accessed 2015, May 10"
 }
 
-% Apereo Home Page Incubator Project on Learning Analytics Initiative
+
 @misc{apereoHomePageIncubatorLAI,
 title = {Apereo Home Page Incubator Project on Learning Analytics Initiative},
 month = August,
@@ -717,7 +632,7 @@ howpublished={\url{https://www.apereo.org/communities/learning-analytics-initiat
 note = "Online; accessed 2016, February 04"
 }
 
-Opencontent
+
 @misc{openContentWeb,
 author = "Opencontent.org",
 title = "Defining the Open in Open Content",
@@ -726,7 +641,7 @@ url = {http://www.opencontent.org/definition/},
 note = "Online; accessed 2016, February 04"
 }
 
-maven
+
 @misc{apacheMavenWeb,
 author = "The Apache Software Foundation",
 title = "Maven Introduction",
@@ -735,7 +650,7 @@ url = {https://maven.apache.org/what-is-maven.html},
 note = "Online; accessed 2016, 10 February"
 }
 
-Jitpack
+
 @misc{jitpackIoWeb,
 author = "JitPack.io",
 title = "JitPack, Publish JVM and Android libraries",
@@ -744,7 +659,7 @@ url = {https://jitpack.io/},
 note = "Online; accessed 2016, 10 February"
 }
 
-Jitpack
+
 @misc{gitHubWeb,
 author = "GitHub, Inc.",
 title = "GitHub",
@@ -752,4 +667,3 @@ year = "2016",
 url = {https://github.com/},
 note = "Online; accessed 2016, 19 February"
 }
-```
